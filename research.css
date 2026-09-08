@@ -181,6 +181,79 @@
     margin-top: var(--spacing-lg);
 }
 
+/* ---------- Academic profiles ---------- */
+.academic-profiles {
+    padding: var(--spacing-xl) 0;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin-top: var(--spacing-lg);
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+    padding: 1.6rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: inherit;
+    transition: var(--transition-fast);
+}
+
+.profile-card:hover {
+    border-color: var(--border-hot);
+    transform: translateY(-4px);
+}
+
+.profile-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--teal);
+    font-size: 1.15rem;
+}
+
+.profile-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+}
+
+.profile-card .orcid-icon {
+    color: #a6ce39;
+}
+
+.profile-card h3 {
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.profile-card p {
+    color: var(--text-2);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin: 0;
+}
+
+.profile-id {
+    margin-top: auto;
+    padding-top: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-3);
+    letter-spacing: 0.02em;
+}
+
 .pub-meta {
     display: flex;
     flex-wrap: wrap;

@@ -1354,6 +1354,13 @@ section[id] {
     fill: currentColor;
 }
 
+.contact-link i {
+    font-size: 1.05rem;
+    line-height: 1;
+    width: 18px;
+    text-align: center;
+}
+
 /* ---------- Footer ---------- */
 .footer {
     border-top: 1px solid var(--border);
