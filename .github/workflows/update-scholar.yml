@@ -13,14 +13,16 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Install scholarly
-        run: pip install --quiet scholarly free-proxy "httpx<0.28"
+        # bibtexparser 2.x removed a module that scholarly imports, so the
+        # sync failed softly every week and never updated anything
+        run: pip install --quiet scholarly free-proxy "httpx<0.28" "bibtexparser<2"
 
       - name: Refresh data/publications.json
         run: python scripts/update_scholar.py
